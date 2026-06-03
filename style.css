@@ -1,0 +1,109 @@
+/* Fondo general */
+body{
+    background-color:#f4f7fb;
+    font-family:Arial, Helvetica, sans-serif;
+    margin:0;
+    padding:20px;
+}
+
+/* ID solicitado por el reto */
+#contenedor{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    box-shadow:0 0 10px rgba(0,0,0,.15);
+}
+
+/* Clase solicitada por el reto */
+.encabezado{
+    background:#005c99;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-bottom:20px;
+}
+
+/* Imagen */
+img{
+    width:100%;
+    height:auto;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+/* Secciones */
+.seccion{
+    background:#e8f4ff;
+    padding:15px;
+    margin-top:15px;
+    border-left:5px solid #005c99;
+}
+
+/* Contenido */
+.contenido{
+    margin-left:30px;
+    margin-right:30px;
+    text-align:justify;
+    line-height:1.8;
+}
+
+/* Texto destacado */
+.destacado{
+    color:#cc0000;
+    font-weight:bold;
+}
+
+/* Titulos */
+h1{
+    margin:0;
+}
+
+h2{
+    color:#005c99;
+}
+
+/* Links */
+a{
+    color:#0066cc;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+/* Listas */
+ol, ul{
+    margin-left:40px;
+}
+
+/* Tabla */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th{
+    background:#005c99;
+    color:white;
+}
+
+th, td{
+    border:1px solid #cccccc;
+    padding:12px;
+}
+
+tfoot{
+    background:#f0f0f0;
+    font-weight:bold;
+}
+
+/* Clase extra */
+.titulo-servicios{
+    margin-top:30px;
+}
+
